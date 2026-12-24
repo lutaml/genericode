@@ -4,7 +4,7 @@ require 'genericode'
 require 'canon'
 require 'canon/rspec_matchers'
 
-# Configure Canon to ignore XML comments (lutaml-model doesn't preserve them)
+# Configure Canon to ignore XML comments (lutaml doesn't preserve them)
 Canon::Config.configure do |config|
   config.xml.match.options = { comments: :ignore }
 end
